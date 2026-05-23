@@ -1,0 +1,135 @@
+{
+  "savingsGoal": {
+    "current": 12450,
+    "target": 15000
+  },
+  "budgets": [
+    {
+      "category": "Housing & Utilities",
+      "limit": 2500,
+      "type": "Fixed",
+      "icon": "home",
+      "class": "bg-primary-container/30 text-primary"
+    },
+    {
+      "category": "Culinary & Dining",
+      "limit": 800,
+      "type": "Flexible",
+      "icon": "restaurant",
+      "class": "bg-tertiary-container/30 text-tertiary"
+    },
+    {
+      "category": "Travel & Leisure",
+      "limit": 1000,
+      "type": "Discretionary",
+      "icon": "flight_takeoff",
+      "class": "bg-secondary-container/50 text-secondary"
+    }
+  ],
+  "transactions": [
+    {
+      "id": "tx_1",
+      "date": "2026-05-22",
+      "time": "10:15 AM",
+      "entity": "Air France",
+      "category": "Travel & Leisure",
+      "type": "expense",
+      "amount": 1200,
+      "status": "Cleared"
+    },
+    {
+      "id": "tx_2",
+      "date": "2026-05-20",
+      "time": "08:30 PM",
+      "entity": "Le Bernardin",
+      "category": "Culinary & Dining",
+      "type": "expense",
+      "amount": 420,
+      "status": "Cleared"
+    },
+    {
+      "id": "tx_3",
+      "date": "2026-05-18",
+      "time": "09:00 AM",
+      "entity": "Acme Corp Dividend",
+      "category": "Investment Income",
+      "type": "income",
+      "amount": 3200,
+      "status": "Cleared"
+    },
+    {
+      "id": "tx_4",
+      "date": "2026-05-15",
+      "time": "09:41 AM",
+      "entity": "Acme Corp Consulting Retainer",
+      "category": "Revenue Streams",
+      "type": "income",
+      "amount": 12500,
+      "status": "Cleared"
+    },
+    {
+      "id": "tx_5",
+      "date": "2026-05-12",
+      "time": "02:20 PM",
+      "entity": "Workspace Aesthetics Inc.",
+      "category": "Capital Acquisition",
+      "type": "expense",
+      "amount": 3450,
+      "status": "Cleared"
+    },
+    {
+      "id": "tx_6",
+      "date": "2026-05-10",
+      "time": "11:05 AM",
+      "entity": "Cloud Infrastructure AW",
+      "category": "Operational Expenses",
+      "type": "expense",
+      "amount": 845.5,
+      "status": "Pending"
+    },
+    {
+      "id": "tx_7",
+      "date": "2026-05-08",
+      "time": "04:45 PM",
+      "entity": "Global Typography License",
+      "category": "Operational Expenses",
+      "type": "expense",
+      "amount": 1200,
+      "status": "Cleared"
+    },
+    {
+      "id": "tx_8",
+      "date": "2026-05-05",
+      "time": "08:00 AM",
+      "entity": "Mortgage / Rental Payment",
+      "category": "Housing & Utilities",
+      "type": "expense",
+      "amount": 2000,
+      "status": "Cleared"
+    },
+    {
+      "id": "tx_9",
+      "date": "2026-05-02",
+      "time": "11:15 AM",
+      "entity": "Electric & Gas Utility",
+      "category": "Housing & Utilities",
+      "type": "expense",
+      "amount": 450,
+      "status": "Cleared"
+    },
+    {
+      "id": "tx_1779519706599",
+      "date": "2026-05-23",
+      "time": "12:31 pm",
+      "entity": "Test Dinner",
+      "category": "Culinary & Dining",
+      "type": "expense",
+      "amount": 150,
+      "status": "Cleared"
+    }
+  ],
+  "curatorNote": {
+    "date": "May 23, 2026",
+    "text": "Curator's Note:\n\nMay's financial cadence reveals a robust ingress of capital, primarily propelled by the substantial Acme Corp Consulting Retainer and a timely dividend distribution, collectively fostering a highly positive liquidity progression. This robust revenue generation has facilitated a significant capital allocation towards Workspace Aesthetics Inc., indicating a strategic investment in tangible assets likely enhancing operational infrastructure or personal environment. The overall financial status for the period is demonstrably strong, with income significantly outpacing the cumulative expenditures.\n\nConcurrently, a discernible pattern of discretionary expenditure is observed, notably across premium culinary experiences at establishments like Le Bernardin and travel commitments with Air France. While these outlays contribute to lifestyle enrichment, their aggregate value warrants consideration in the context of broader capital stewardship. Operational expenses, encompassing Cloud Infrastructure and Global Typography licensing, are also noted as essential recurrent outlays supporting ongoing endeavors."
+  }
+}
